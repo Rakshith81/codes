@@ -1,0 +1,154 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "removeduplicates",
+            "request": "launch",
+            "mainClass": "removeduplicates",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "binary",
+            "request": "launch",
+            "mainClass": "binary",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "conatenate",
+            "request": "launch",
+            "mainClass": "conatenate",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "find",
+            "request": "launch",
+            "mainClass": "find",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "fact",
+            "request": "launch",
+            "mainClass": "fact",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Strings",
+            "request": "launch",
+            "mainClass": "Strings",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "Test",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "array1",
+            "request": "launch",
+            "mainClass": "array1",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "bubblesort",
+            "request": "launch",
+            "mainClass": "bubblesort",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "calc",
+            "request": "launch",
+            "mainClass": "calc",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "detail",
+            "request": "launch",
+            "mainClass": "detail",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "dict",
+            "request": "launch",
+            "mainClass": "dict",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "evenss",
+            "request": "launch",
+            "mainClass": "evenss",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "fibonacci",
+            "request": "launch",
+            "mainClass": "fibonacci",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "linear",
+            "request": "launch",
+            "mainClass": "linear",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "max",
+            "request": "launch",
+            "mainClass": "max",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "palindromee",
+            "request": "launch",
+            "mainClass": "palindromee",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "patterns",
+            "request": "launch",
+            "mainClass": "patterns",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "primes",
+            "request": "launch",
+            "mainClass": "primes",
+            "projectName": "java1course_d1c67c09"
+        },
+        {
+            "type": "java",
+            "name": "reverse",
+            "request": "launch",
+            "mainClass": "reverse",
+            "projectName": "java1course_d1c67c09"
+        }
+    ]
+}
